@@ -1,6 +1,6 @@
 services:
   origin:
-    image: ghcr.io/bluesky-social/pds:0.4.107
+    image: ghcr.io/bluesky-social/pds:0.4.600
     restart: unless-stopped
     volumes:
       - type: bind
@@ -9,7 +9,7 @@ services:
     env_file:
       - ./pds/origin/pds.env
   destination:
-    image: ghcr.io/bluesky-social/pds:0.4.107
+    image: ghcr.io/bluesky-social/pds:0.4.600
     restart: unless-stopped
     volumes:
       - type: bind
