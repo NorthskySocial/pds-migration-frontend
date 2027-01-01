@@ -90,7 +90,7 @@ jobs:
           persist-credentials: false
 
       - name: Trigger staging deployment via webhook
-        uses: peter-evans/repository-dispatch@28959ce8df70de7be546dd1250a005dd32156697 # v4.0.1
+        uses: peter-evans/repository-dispatch@3f40440ec41d4ddbb8d5547227de8c83cd0ca85d # v4.0.2
         with:
           token: ${{ secrets.DEPLOYMENT_WEBHOOK_TOKEN }}
           repository: ${{ secrets.DEPLOYMENT_WEBHOOK_REPOSITORY }}
@@ -155,7 +155,7 @@ jobs:
       contents: read
     steps:
       - name: Trigger release through webhook
-        uses: peter-evans/repository-dispatch@28959ce8df70de7be546dd1250a005dd32156697 # v4.0.1
+        uses: peter-evans/repository-dispatch@3f40440ec41d4ddbb8d5547227de8c83cd0ca85d # v4.0.2
         with:
           token: ${{ secrets.DEPLOYMENT_WEBHOOK_TOKEN }}
           repository: ${{ secrets.DEPLOYMENT_WEBHOOK_REPOSITORY }}
@@ -172,7 +172,7 @@ jobs:
         run: sleep 120s
 
       - name: Notify Discord of successful deployment
-        uses: rjstone/discord-webhook-notify@132f73d6641aefdf9e0a1612c8a0ff237b9590d2 # v2.3.1
+        uses: rjstone/discord-webhook-notify@f158e0b66f8a590c00711fa246fbcc9b32775680 # v2.3.2
         with:
           webhookUrl: ${{ secrets.DISCORD_WEBHOOK }}
           severity: info
